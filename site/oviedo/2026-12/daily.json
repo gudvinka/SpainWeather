@@ -26,5 +26,12 @@
     "rain": 0,
     "sun": 7,
     "source": "aemet-1249X"
+  },
+  "2026-12-05": {
+    "tMax": 15.9,
+    "tMin": 8,
+    "rain": 0,
+    "sun": 6.2,
+    "source": "aemet-1249X"
   }
 }

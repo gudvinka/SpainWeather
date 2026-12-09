@@ -3,3 +3,4 @@
 {"time":"2026-12-01T14:01","source":"камера sannicolas","level":"warn","message":"кадр камеры старый: 851 мин"}
 {"time":"2026-12-01T14:01","source":"небо и воздух","level":"warn","message":"Open-Meteo недоступен: Open-Meteo: HTTP 503"}
 {"time":"2026-12-02T10:01","source":"камера sannicolas","level":"warn","message":"кадр камеры старый: 612 мин"}
+{"time":"2026-12-09T10:01","source":"камера sannicolas","level":"warn","message":"кадр камеры старый: 612 мин"}
