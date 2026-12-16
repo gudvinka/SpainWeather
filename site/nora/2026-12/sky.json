@@ -1,7 +1,7 @@
 {
   "2026-12-01": {
     "cloud": 100,
-    "sunHours": 5.8,
+    "sunHours": 5.6,
     "aqiMax": 39,
     "rain": 0,
     "rainDay": 0,
@@ -71,7 +71,7 @@
   },
   "2026-12-03": {
     "cloud": 0,
-    "sunHours": 8,
+    "sunHours": 8.2,
     "aqiMax": 39,
     "rain": 0,
     "rainDay": 0,
@@ -106,7 +106,7 @@
   },
   "2026-12-04": {
     "cloud": 11,
-    "sunHours": 8,
+    "sunHours": 8.2,
     "aqiMax": 50,
     "rain": 0,
     "rainDay": 0,
@@ -141,7 +141,7 @@
   },
   "2026-12-05": {
     "cloud": 100,
-    "sunHours": 3.9,
+    "sunHours": 3.8,
     "aqiMax": 45,
     "rain": 3.3,
     "rainDay": 3.3,
@@ -176,7 +176,7 @@
   },
   "2026-12-06": {
     "cloud": 85,
-    "sunHours": 4.1,
+    "sunHours": 4,
     "aqiMax": 27,
     "rain": 0.7,
     "rainDay": 0.5,
@@ -211,7 +211,7 @@
   },
   "2026-12-07": {
     "cloud": 9,
-    "sunHours": 8,
+    "sunHours": 8.2,
     "aqiMax": 40,
     "rain": 0,
     "rainDay": 0,
@@ -246,7 +246,7 @@
   },
   "2026-12-08": {
     "cloud": 82,
-    "sunHours": 7.1,
+    "sunHours": 6.9,
     "aqiMax": 40,
     "rain": 0,
     "rainDay": 0,
@@ -281,7 +281,7 @@
   },
   "2026-12-09": {
     "cloud": 41,
-    "sunHours": 8,
+    "sunHours": 8.1,
     "aqiMax": 32,
     "rain": 0,
     "rainDay": 0,
@@ -316,7 +316,7 @@
   },
   "2026-12-10": {
     "cloud": 73,
-    "sunHours": 5.6,
+    "sunHours": 5.7,
     "aqiMax": 42,
     "rain": 0,
     "rainDay": 0,
@@ -351,7 +351,7 @@
   },
   "2026-12-11": {
     "cloud": 75,
-    "sunHours": 3.1,
+    "sunHours": 2.8,
     "aqiMax": 42,
     "rain": 1,
     "rainDay": 0.9,
@@ -456,7 +456,7 @@
   },
   "2026-12-14": {
     "cloud": 0,
-    "sunHours": 8,
+    "sunHours": 8.1,
     "aqiMax": 42,
     "rain": 0,
     "rainDay": 0,
@@ -491,7 +491,7 @@
   },
   "2026-12-15": {
     "cloud": 32,
-    "sunHours": 8,
+    "sunHours": 7.9,
     "aqiMax": 41,
     "rain": 0,
     "rainDay": 0,
@@ -525,8 +525,8 @@
     ]
   },
   "2026-12-16": {
-    "cloud": 100,
-    "sunHours": 1,
+    "cloud": 84,
+    "sunHours": 4.7,
     "aqiMax": 33,
     "rain": 0,
     "rainDay": 0,
@@ -543,7 +543,11 @@
       6.6,
       7,
       8.2,
-      9.5
+      10,
+      12.4,
+      14.3,
+      16.2,
+      16.1
     ]
   }
 }

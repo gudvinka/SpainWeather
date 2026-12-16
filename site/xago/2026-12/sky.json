@@ -1,7 +1,7 @@
 {
   "2026-12-01": {
     "cloud": 91,
-    "sunHours": 5.6,
+    "sunHours": 5.7,
     "aqiMax": 49,
     "rain": 0,
     "rainDay": 0,
@@ -36,7 +36,7 @@
   },
   "2026-12-02": {
     "cloud": 84,
-    "sunHours": 7.9,
+    "sunHours": 7.8,
     "aqiMax": 47,
     "rain": 0,
     "rainDay": 0,
@@ -71,7 +71,7 @@
   },
   "2026-12-03": {
     "cloud": 0,
-    "sunHours": 8,
+    "sunHours": 8.2,
     "aqiMax": 46,
     "rain": 0,
     "rainDay": 0,
@@ -106,7 +106,7 @@
   },
   "2026-12-04": {
     "cloud": 21,
-    "sunHours": 7.4,
+    "sunHours": 7.6,
     "aqiMax": 49,
     "rain": 0,
     "rainDay": 0,
@@ -141,7 +141,7 @@
   },
   "2026-12-05": {
     "cloud": 90,
-    "sunHours": 3.3,
+    "sunHours": 3.2,
     "aqiMax": 40,
     "rain": 0.2,
     "rainDay": 0.2,
@@ -211,7 +211,7 @@
   },
   "2026-12-07": {
     "cloud": 1,
-    "sunHours": 8,
+    "sunHours": 8.2,
     "aqiMax": 44,
     "rain": 0,
     "rainDay": 0,
@@ -246,7 +246,7 @@
   },
   "2026-12-08": {
     "cloud": 76,
-    "sunHours": 7.3,
+    "sunHours": 7.1,
     "aqiMax": 48,
     "rain": 0,
     "rainDay": 0,
@@ -316,7 +316,7 @@
   },
   "2026-12-10": {
     "cloud": 72,
-    "sunHours": 7.6,
+    "sunHours": 7.8,
     "aqiMax": 44,
     "rain": 0,
     "rainDay": 0,
@@ -351,7 +351,7 @@
   },
   "2026-12-11": {
     "cloud": 98,
-    "sunHours": 1.1,
+    "sunHours": 1,
     "aqiMax": 33,
     "rain": 0.8,
     "rainDay": 0.7,
@@ -456,7 +456,7 @@
   },
   "2026-12-14": {
     "cloud": 2,
-    "sunHours": 8,
+    "sunHours": 8.1,
     "aqiMax": 48,
     "rain": 0,
     "rainDay": 0,
@@ -491,7 +491,7 @@
   },
   "2026-12-15": {
     "cloud": 24,
-    "sunHours": 8,
+    "sunHours": 7.8,
     "aqiMax": 52,
     "rain": 0,
     "rainDay": 0,
@@ -525,8 +525,8 @@
     ]
   },
   "2026-12-16": {
-    "cloud": 100,
-    "sunHours": 1,
+    "cloud": 99,
+    "sunHours": 3.4,
     "aqiMax": 43,
     "rain": 0,
     "rainDay": 0,
@@ -543,7 +543,11 @@
       7.4,
       7.4,
       7.5,
-      8.9
+      9,
+      11.3,
+      13.6,
+      14.3,
+      14
     ]
   }
 }

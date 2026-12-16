@@ -1,7 +1,7 @@
 {
   "2026-12-01": {
     "cloud": 0,
-    "sunHours": 9.7,
+    "sunHours": 9.1,
     "aqiMax": 52,
     "rain": 0,
     "rainDay": 0,
@@ -36,7 +36,7 @@
   },
   "2026-12-02": {
     "cloud": 30,
-    "sunHours": 8.8,
+    "sunHours": 8.5,
     "aqiMax": 47,
     "rain": 0,
     "rainDay": 0,
@@ -71,7 +71,7 @@
   },
   "2026-12-03": {
     "cloud": 34,
-    "sunHours": 9.2,
+    "sunHours": 9,
     "aqiMax": 42,
     "rain": 0,
     "rainDay": 0,
@@ -106,7 +106,7 @@
   },
   "2026-12-04": {
     "cloud": 0,
-    "sunHours": 9.6,
+    "sunHours": 9,
     "aqiMax": 49,
     "rain": 0,
     "rainDay": 0,
@@ -141,7 +141,7 @@
   },
   "2026-12-05": {
     "cloud": 9,
-    "sunHours": 9.3,
+    "sunHours": 9,
     "aqiMax": 51,
     "rain": 0,
     "rainDay": 0,
@@ -176,7 +176,7 @@
   },
   "2026-12-06": {
     "cloud": 28,
-    "sunHours": 9.3,
+    "sunHours": 9,
     "aqiMax": 46,
     "rain": 1.2,
     "rainDay": 0.2,
@@ -211,7 +211,7 @@
   },
   "2026-12-07": {
     "cloud": 47,
-    "sunHours": 9,
+    "sunHours": 8.8,
     "aqiMax": 53,
     "rain": 7,
     "rainDay": 0,
@@ -246,7 +246,7 @@
   },
   "2026-12-08": {
     "cloud": 15,
-    "sunHours": 9.2,
+    "sunHours": 9,
     "aqiMax": 56,
     "rain": 0,
     "rainDay": 0,
@@ -281,7 +281,7 @@
   },
   "2026-12-09": {
     "cloud": 19,
-    "sunHours": 8.9,
+    "sunHours": 8.8,
     "aqiMax": 59,
     "rain": 0,
     "rainDay": 0,
@@ -316,7 +316,7 @@
   },
   "2026-12-10": {
     "cloud": 4,
-    "sunHours": 9,
+    "sunHours": 8.8,
     "aqiMax": 59,
     "rain": 0,
     "rainDay": 0,
@@ -351,7 +351,7 @@
   },
   "2026-12-11": {
     "cloud": 0,
-    "sunHours": 9.3,
+    "sunHours": 8.9,
     "aqiMax": 39,
     "rain": 0,
     "rainDay": 0,
@@ -386,7 +386,7 @@
   },
   "2026-12-12": {
     "cloud": 0,
-    "sunHours": 9.3,
+    "sunHours": 8.9,
     "aqiMax": 42,
     "rain": 0,
     "rainDay": 0,
@@ -421,7 +421,7 @@
   },
   "2026-12-13": {
     "cloud": 5,
-    "sunHours": 9.2,
+    "sunHours": 8.9,
     "aqiMax": 47,
     "rain": 0,
     "rainDay": 0,
@@ -456,7 +456,7 @@
   },
   "2026-12-14": {
     "cloud": 0,
-    "sunHours": 9.2,
+    "sunHours": 8.9,
     "aqiMax": 55,
     "rain": 0,
     "rainDay": 0,
@@ -491,7 +491,7 @@
   },
   "2026-12-15": {
     "cloud": 2,
-    "sunHours": 9,
+    "sunHours": 8.7,
     "aqiMax": 56,
     "rain": 0,
     "rainDay": 0,
@@ -526,7 +526,7 @@
   },
   "2026-12-16": {
     "cloud": 0,
-    "sunHours": 1.1,
+    "sunHours": 5.2,
     "aqiMax": 49,
     "rain": 0,
     "rainDay": 0,
@@ -540,10 +540,14 @@
       8.1,
       7.8,
       7.6,
-      7.3,
-      7.1,
       7.2,
-      9.6
+      7.2,
+      7.4,
+      10,
+      13.4,
+      15.1,
+      16.4,
+      16.8
     ]
   }
 }

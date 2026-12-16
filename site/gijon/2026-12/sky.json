@@ -1,7 +1,7 @@
 {
   "2026-12-01": {
     "cloud": 100,
-    "sunHours": 5.3,
+    "sunHours": 5.2,
     "aqiMax": 50,
     "rain": 0,
     "rainDay": 0,
@@ -71,7 +71,7 @@
   },
   "2026-12-03": {
     "cloud": 0,
-    "sunHours": 8,
+    "sunHours": 8.2,
     "aqiMax": 48,
     "rain": 0,
     "rainDay": 0,
@@ -106,7 +106,7 @@
   },
   "2026-12-04": {
     "cloud": 11,
-    "sunHours": 8,
+    "sunHours": 8.2,
     "aqiMax": 54,
     "rain": 0,
     "rainDay": 0,
@@ -141,7 +141,7 @@
   },
   "2026-12-05": {
     "cloud": 99,
-    "sunHours": 2.8,
+    "sunHours": 2.7,
     "aqiMax": 49,
     "rain": 2.9,
     "rainDay": 2.9,
@@ -176,7 +176,7 @@
   },
   "2026-12-06": {
     "cloud": 77,
-    "sunHours": 4.7,
+    "sunHours": 4.6,
     "aqiMax": 30,
     "rain": 0.5,
     "rainDay": 0.4,
@@ -211,7 +211,7 @@
   },
   "2026-12-07": {
     "cloud": 7,
-    "sunHours": 8,
+    "sunHours": 8.2,
     "aqiMax": 45,
     "rain": 0,
     "rainDay": 0,
@@ -281,7 +281,7 @@
   },
   "2026-12-09": {
     "cloud": 33,
-    "sunHours": 8,
+    "sunHours": 8.1,
     "aqiMax": 41,
     "rain": 0,
     "rainDay": 0,
@@ -316,7 +316,7 @@
   },
   "2026-12-10": {
     "cloud": 74,
-    "sunHours": 7.2,
+    "sunHours": 7.4,
     "aqiMax": 47,
     "rain": 0,
     "rainDay": 0,
@@ -351,7 +351,7 @@
   },
   "2026-12-11": {
     "cloud": 99,
-    "sunHours": 3.5,
+    "sunHours": 3.3,
     "aqiMax": 45,
     "rain": 0.3,
     "rainDay": 0.3,
@@ -386,7 +386,7 @@
   },
   "2026-12-12": {
     "cloud": 100,
-    "sunHours": 0.8,
+    "sunHours": 0.7,
     "aqiMax": 47,
     "rain": 0.3,
     "rainDay": 0.2,
@@ -491,7 +491,7 @@
   },
   "2026-12-15": {
     "cloud": 22,
-    "sunHours": 8,
+    "sunHours": 7.9,
     "aqiMax": 48,
     "rain": 0,
     "rainDay": 0,
@@ -525,8 +525,8 @@
     ]
   },
   "2026-12-16": {
-    "cloud": 96,
-    "sunHours": 1,
+    "cloud": 86,
+    "sunHours": 4.2,
     "aqiMax": 33,
     "rain": 0,
     "rainDay": 0,
@@ -543,7 +543,11 @@
       9.2,
       9.4,
       9.7,
-      12.2
+      13.1,
+      15,
+      16.4,
+      16.8,
+      16.7
     ]
   }
 }
