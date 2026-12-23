@@ -15,3 +15,4 @@
 {"time":"2026-12-16T14:00","source":"камера sannicolas","level":"warn","message":"кадр камеры старый: 791 мин"}
 {"time":"2026-12-20T17:02","source":"станция","level":"error","message":"UGR Albayzín недоступна: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.ugr.es:443, timeout: 10000ms))"}
 {"time":"2026-12-20T17:02","source":"небо и воздух","level":"warn","message":"Open-Meteo недоступен: Open-Meteo: HTTP 429"}
+{"time":"2026-12-23T10:01","source":"камера sannicolas","level":"warn","message":"кадр камеры старый: 552 мин"}

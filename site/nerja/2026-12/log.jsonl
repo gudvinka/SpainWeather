@@ -4,3 +4,4 @@
 {"time":"2026-12-20T17:02","source":"небо и воздух","level":"warn","message":"Open-Meteo недоступен: Open-Meteo: HTTP 429"}
 {"time":"2026-12-22T14:01","source":"камера","level":"warn","message":"кадр камеры старый: 201 мин"}
 {"time":"2026-12-22T17:01","source":"камера","level":"warn","message":"кадр камеры старый: 381 мин"}
+{"time":"2026-12-23T10:01","source":"камера","level":"warn","message":"кадр камеры старый: 1401 мин"}
