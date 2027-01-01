@@ -39,6 +39,16 @@
     "sunrise": "08:09",
     "sunset": "17:57"
   },
+  "2023-01": {
+    "days": 31,
+    "tMax": 11.9,
+    "rainy": 6,
+    "grey": 0,
+    "heat": 0,
+    "badAir": 0,
+    "sunrise": "08:28",
+    "sunset": "18:07"
+  },
   "2023-09": {
     "days": 30,
     "tMax": 28.2,
@@ -78,6 +88,16 @@
     "badAir": 0,
     "sunrise": "08:09",
     "sunset": "17:57"
+  },
+  "2024-01": {
+    "days": 31,
+    "tMax": 15.8,
+    "rainy": 8,
+    "grey": 1,
+    "heat": 0,
+    "badAir": 1,
+    "sunrise": "08:28",
+    "sunset": "18:07"
   },
   "2024-09": {
     "days": 30,
@@ -119,6 +139,16 @@
     "sunrise": "08:09",
     "sunset": "17:57"
   },
+  "2025-01": {
+    "days": 31,
+    "tMax": 13.2,
+    "rainy": 9,
+    "grey": 0,
+    "heat": 0,
+    "badAir": 0,
+    "sunrise": "08:28",
+    "sunset": "18:07"
+  },
   "2025-09": {
     "days": 30,
     "tMax": 29.9,
@@ -158,5 +188,15 @@
     "badAir": 0,
     "sunrise": "08:09",
     "sunset": "17:57"
+  },
+  "2026-01": {
+    "days": 31,
+    "tMax": 11,
+    "rainy": 16,
+    "grey": 3,
+    "heat": 0,
+    "badAir": 0,
+    "sunrise": "08:28",
+    "sunset": "18:07"
   }
 }
